@@ -1,0 +1,54 @@
+{
+  "name": "pi-workspace-plugin",
+  "version": "0.1.0",
+  "description": "Workspace-scoped plugin loader and MCP bridge for Pi: auto-discover packages, extensions, skills, prompts, themes, and MCP servers from .pi-workspace.",
+  "license": "MIT",
+  "author": "Zzz210s",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zzz210s/pi-workspace-plugin.git"
+  },
+  "homepage": "https://github.com/Zzz210s/pi-workspace-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/Zzz210s/pi-workspace-plugin/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi",
+    "workspace",
+    "plugins",
+    "skills",
+    "mcp"
+  ],
+  "bin": {
+    "pi-workspace-plugin": "bin/pi-workspace-plugin.js"
+  },
+  "files": [
+    "bin",
+    "extensions",
+    "lib",
+    "skills",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-coding-agent": {
+      "optional": true
+    }
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/workspace-resources.ts"
+    ]
+  }
+}
